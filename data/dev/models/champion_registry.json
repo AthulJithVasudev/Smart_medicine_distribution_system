@@ -1,0 +1,8 @@
+{
+  "demand_forecasting": {
+    "model_type": "HybridForecaster",
+    "metric_name": "wape",
+    "metric_value": 0.6367,
+    "metadata": {}
+  }
+}
